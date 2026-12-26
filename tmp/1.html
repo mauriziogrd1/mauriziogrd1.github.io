@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,8 +15,8 @@
     <!-- Immagine di anteprima (OBBLIGATORIA per Facebook) -->
     <!-- Consigliata: 1200x630 pixel in JPG o PNG -->
     <meta property="og:image" content="https://mauriziogrd1.github.io/tmp/1.jpeg">
-    <meta property="og:image:width" content="360">
-    <meta property="og:image:height" content="640">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Tag specifici per il video MP4 -->
     <meta property="og:video" content="https://mauriziogrd1.github.io/tmp/1.mp4">
@@ -30,14 +31,22 @@
             max-width: 360px; /* mantiene la risoluzione nativa senza sgranare troppo */
             aspect-ratio: 9 / 16;
         }
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
     </style>
 </head>
 <body>
 
+
+<main>
 <video autoplay loop muted controls playsinline poster="https://mauriziogrd1.github.io/tmp/1.jpeg">
     <source src="https://mauriziogrd1.github.io/tmp/1.mp4" type="video/mp4">
     Il tuo browser non supporta la riproduzione di video HTML5.
 </video>
-
+</main>
 </body>
 </html>
